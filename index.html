@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RESILA Marketing</title>
 <meta name="description" content="RESILA Marketing · Edición de video, redes sociales, sitios web y Google Maps para negocios en León, Guanajuato.">
+<meta property="og:title" content="RESILA Marketing · León, Gto.">
+<meta property="og:description" content="Videos, redes sociales, páginas web y Google Maps para que tu negocio se vea, se recuerde y siga creciendo.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141a36">
 <link rel="icon" href="img/logo-r.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
@@ -15,7 +19,8 @@
    COLOUR+TYPE: marino profundo, plata, degradado cian→magenta→naranja de la flecha; Michroma (como el logotipo) + Manrope.
    LAYOUT: bandas a lo ancho, secciones como paneles con esquinas cortadas, estilo del fondo del logo. */
 :root{color-scheme:dark;--bg:#141a36;--bg2:#1b2246;--panel:#212a55;--ink:#eef0fa;--mute:#aeb4d6;--line:#36407a;
---c:#13d0f5;--m:#d43ef0;--o:#ff7a45;--grad:linear-gradient(100deg,var(--c),var(--m) 55%,var(--o))}
+--c:#13d0f5;--m:#d43ef0;--o:#ff7a45;--grad:linear-gradient(100deg,var(--c),var(--m) 55%,var(--o));--grad-btn:linear-gradient(100deg,#06779c,#a92bc2 55%,#c2410c)}
+:root[data-theme=light]{--grad:linear-gradient(100deg,#06779c,#a92bc2 55%,#c2410c)}
 :root[data-theme=light]{color-scheme:light;--bg:#f3f4fb;--bg2:#e8eaf7;--panel:#fff;--ink:#141a36;--mute:#4c5380;--line:#cfd3ee}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -37,7 +42,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);fl
 .links{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;font-size:15px}
 .links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font:800 15px Manrope,system-ui,sans-serif}
-.btn-main{background:var(--grad);color:#fff;box-shadow:0 8px 28px -8px var(--m)}
+.btn-main{background:var(--grad-btn);color:#fff;box-shadow:0 8px 28px -8px var(--m)}
 .btn-ghost{border:1px solid var(--line);color:var(--ink);background:transparent}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--c);outline-offset:3px}
 /* hero */
@@ -74,7 +79,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);fl
 .pk .card{display:flex;flex-direction:column}
 .pk .big{font-family:Michroma,Manrope,sans-serif;font-size:clamp(26px,3vw,34px);margin:6px 0 2px;white-space:nowrap}
 .pk .card.hot{background:linear-gradient(var(--panel),var(--panel)) padding-box,var(--grad) border-box;border:2px solid transparent}
-.badge{position:absolute;top:-13px;left:22px;background:var(--grad);color:#fff;font-size:13px;font-weight:800;padding:4px 12px;border-radius:999px}
+.badge{position:absolute;top:-13px;left:22px;background:var(--grad-btn);color:#fff;font-size:13px;font-weight:800;padding:4px 12px;border-radius:999px}
 .pk ul{flex:1}
 .pk .btn{align-self:flex-start}
 .extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
@@ -93,7 +98,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);fl
 .steps .card::before{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 /* team */
 .team{grid-template-columns:repeat(3,minmax(0,1fr))}
-.av{width:64px;height:64px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-family:Michroma,Manrope,sans-serif;color:#fff;font-size:20px;margin-bottom:14px}
+.av{width:64px;height:64px;border-radius:50%;background:var(--grad-btn);display:grid;place-items:center;font-family:Michroma,Manrope,sans-serif;color:#fff;font-size:20px;margin-bottom:14px}
 .role{color:var(--mute);font-size:15px}
 /* contact */
 .contact{background:radial-gradient(70% 90% at 100% 0,#4a2a7a 0,transparent 60%),radial-gradient(60% 80% at 0 100%,#163f80 0,transparent 60%),var(--bg2)}
@@ -104,25 +109,30 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);fl
 .cbox a.row:last-child{border:0}
 .cbox svg{width:30px;height:30px;flex:none}
 .cbox small{display:block;color:var(--mute)}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--panel);color:var(--ink);padding:10px 16px;border-radius:8px}.skip:focus{top:12px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#1f9d55;box-shadow:0 10px 30px -6px #000a}.fab svg{width:30px;height:30px}
 footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.js .reveal.in{opacity:1;transform:none}
 @media(max-width:1000px){.svc,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.pf,.pk,.team,.extras{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:760px){.hero-in,.contact .wrap,.mvg{grid-template-columns:minmax(0,1fr)}.links{display:none}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero-in,.contact .wrap,.mvg{grid-template-columns:minmax(0,1fr)}.links{order:3;width:100%;margin:0;flex-wrap:nowrap;overflow-x:auto;gap:4px;scrollbar-width:none}.links a{flex:none;padding:10px 12px;min-height:44px;display:flex;align-items:center}.brand{margin-right:auto}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.svc,.steps,.pf,.pk,.team,.extras{grid-template-columns:minmax(0,1fr)}.chip{font-size:13px;padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
+<a class="skip" href="#principal">Saltar al contenido</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#13d0f5"/><stop offset=".55" stop-color="#d43ef0"/><stop offset="1" stop-color="#ff7a45"/></linearGradient>
 </defs></svg>
 
-<nav><div class="wrap">
+<nav aria-label="Principal"><div class="wrap">
   <a class="brand" href="#inicio"><img src="img/logo-r.png" alt="">RESILA</a>
   <div class="links"><a href="#servicios">Servicios</a><a href="#paquetes">Paquetes</a><a href="#portafolio">Portafolio</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a></div>
-  <a class="btn btn-main" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20informes%20de%20sus%20servicios" target="_blank" rel="noopener">Cotiza gratis</a>
+  <a class="btn btn-main" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20informes%20de%20sus%20servicios" target="_blank" rel="noopener" title="Se abre en otra pestaña">Cotiza gratis</a>
 </div></nav>
+<main id="principal">
 
 <header class="hero band" id="inicio">
   <svg class="lines" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 520 L260 240 M960 620 L1220 360" stroke="url(#g)" stroke-width="3" fill="none"/><path d="M0 340 H120 L300 160 M1200 120 H1080 L1000 200 V420" stroke="#ffffff22" fill="none" stroke-width="2"/></svg>
@@ -132,7 +142,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <p class="lead">Somos RESILA Marketing, una agencia de León, Guanajuato. Hacemos videos, manejamos tus redes, construimos tu página web y te ponemos en Google Maps para que más clientes te encuentren y te elijan.</p>
       <p class="lead">RESILA viene de <b>RE</b>yna + <b>SI</b>lva + <b>LA</b>zo, y suena a resiliencia: crecer aunque el mercado se ponga difícil.</p>
       <div class="ctas">
-        <a class="btn btn-main" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20un%20diagn%C3%B3stico%20gratis%20de%20mi%20negocio" target="_blank" rel="noopener">Diagnóstico gratis por WhatsApp</a>
+        <a class="btn btn-main" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20un%20diagn%C3%B3stico%20gratis%20de%20mi%20negocio" target="_blank" rel="noopener" title="Se abre en otra pestaña">Diagnóstico gratis por WhatsApp</a>
         <a class="btn btn-ghost" href="#paquetes">Ver paquetes y precios</a>
       </div>
     </div>
@@ -145,8 +155,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
   <div class="wrap facts reveal">
     <div><b>4</b><span>servicios clave en un solo equipo</span></div>
-    <div><b>1 a 3 sem.</b><span>para tener tu landing page en línea</span></div>
-    <div><b>Mensual</b><span>planes sin plazos forzosos largos</span></div>
+    <div><b>1 a 3 sem.</b><span>tiempo estimado para tu landing page</span></div>
+    <div><b>Gratis</b><span>diagnóstico de tu negocio antes de contratar</span></div>
     <div><b>León, Gto.</b><span>atención en persona y por WhatsApp</span></div>
   </div>
 </header>
@@ -187,8 +197,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="band mv" id="equipo"><div class="wrap">
   <h2>Equipo</h2>
   <div class="grid team">
-    <div class="card cut reveal"><div class="av">MÁ</div><h3>Miguel Ángel Reyes Lazo</h3><p class="role">Atención a clientes y ventas. Él te contesta por WhatsApp.</p><a href="https://www.instagram.com/miguelreyeslazo" target="_blank" rel="noopener">@miguelreyeslazo</a></div>
-    <div class="card cut reveal"><div class="av">ÁS</div><h3>Ángel Saúl Reyna Guerra</h3><p class="role">Desarrollo web: landing pages, sitios y tiendas en línea.</p><a href="https://github.com/IEVN1001-23002685" target="_blank" rel="noopener">GitHub</a></div>
+    <div class="card cut reveal"><div class="av">MÁ</div><h3>Miguel Ángel Reyes Lazo</h3><p class="role">Atención a clientes y ventas. Él te contesta por WhatsApp.</p><a href="https://www.instagram.com/miguelreyeslazo" target="_blank" rel="noopener" title="Se abre en otra pestaña">@miguelreyeslazo</a></div>
+    <div class="card cut reveal"><div class="av">ÁS</div><h3>Ángel Saúl Reyna Guerra</h3><p class="role">Desarrollo web: landing pages, sitios y tiendas en línea.</p><a href="https://github.com/IEVN1001-23002685" target="_blank" rel="noopener" title="Se abre en otra pestaña">GitHub</a></div>
     <div class="card cut reveal"><div class="av">R</div><h3>Equipo RESILA</h3><p class="role">Edición de video, contenido para redes y Google Maps.</p></div>
   </div>
 </div></section>
@@ -197,14 +207,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div>
     <h2>¿Listo para que tu negocio se vea?</h2>
     <p class="lead">Escríbenos y te hacemos un diagnóstico gratis de tus redes, tu página y tu ficha de Google Maps. Te decimos qué mejorar aunque no nos contrates.</p>
-    <a class="btn btn-main" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20un%20diagn%C3%B3stico%20gratis" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <a class="btn btn-main" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20un%20diagn%C3%B3stico%20gratis" target="_blank" rel="noopener" title="Se abre en otra pestaña">Escribir por WhatsApp</a>
   </div>
   <div class="cbox cut">
-    <a class="row" href="https://wa.me/524777982059" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z" fill="url(#g)"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.6 1.1 1.6 2 2.7 2.6.3.1.5.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.5 0 .6-.3 1.5-1.4 1.9-1 .4-2.6.2-4.6-1.2-1.7-1.2-2.9-3-3.2-4-.4-1.2 0-2.3.1-2.4z" fill="#fff"/></svg><span><b>+52 477 798 2059</b><small>WhatsApp · Miguel Ángel</small></span></a>
-    <a class="row" href="https://www.instagram.com/miguelreyeslazo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#g)"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="#fff"/></svg><span><b>@miguelreyeslazo</b><small>Instagram</small></span></a>
+    <a class="row" href="https://wa.me/524777982059" target="_blank" rel="noopener" title="Se abre en otra pestaña"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z" fill="url(#g)"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.6 1.1 1.6 2 2.7 2.6.3.1.5.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.5 0 .6-.3 1.5-1.4 1.9-1 .4-2.6.2-4.6-1.2-1.7-1.2-2.9-3-3.2-4-.4-1.2 0-2.3.1-2.4z" fill="#fff"/></svg><span><b>+52 477 798 2059</b><small>WhatsApp · Miguel Ángel</small></span></a>
+    <a class="row" href="https://www.instagram.com/miguelreyeslazo" target="_blank" rel="noopener" title="Se abre en otra pestaña"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#g)"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="#fff"/></svg><span><b>@miguelreyeslazo</b><small>Instagram</small></span></a>
     <a class="row" href="#inicio"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7z" fill="url(#g)"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg><span><b>León, Guanajuato</b><small>Atención en persona con cita</small></span></a>
   </div>
 </div></section>
+
+<a class="fab" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20informes" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a RESILA"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z" fill="#fff"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.6 1.1 1.6 2 2.7 2.6.3.1.5.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.5 0 .6-.3 1.5-1.4 1.9-1 .4-2.6.2-4.6-1.2-1.7-1.2-2.9-3-3.2-4-.4-1.2 0-2.3.1-2.4z" fill="#1f9d55"/></svg></a>
+</main>
 
 <footer><div class="wrap"><span>© 2026 RESILA Marketing · León, Gto.</span><span>Hecho por el equipo RESILA</span></div></footer>
 
@@ -225,7 +238,7 @@ const pk=[
 {n:'Arranque',p:'$7,900',u:'pago único + $2,500 al mes',l:['Ficha de Google Maps optimizada','Landing page de una sección con WhatsApp','4 reels editados','Manejo de 1 red social el primer mes'],h:0},
 {n:'Impulso',p:'$6,900',u:'al mes',l:['Manejo de Instagram y Facebook','16 publicaciones y 4 reels al mes','Google Maps con mantenimiento','Gestión de anuncios en Meta','Reporte mensual de resultados'],h:1},
 {n:'Resiliencia total',p:'$11,900',u:'al mes',l:['3 redes: Instagram, Facebook y TikTok','20 publicaciones y 8 reels al mes','Sitio web incluido (pago diferido en 6 meses)','Anuncios en Meta y Google','Sesión de fotos y video cada trimestre'],h:0}];
-document.getElementById('pk').innerHTML=pk.map(x=>`<div class="card cut reveal ${x.h?'hot':''}">${x.h?'<span class="badge">El más pedido</span>':''}<h3>${x.n}</h3><div class="big grad">${x.p}</div><div class="note" style="margin:0 0 16px">${x.u}</div><ul>${x.l.map(l=>`<li>${l}</li>`).join('')}</ul><a class="btn ${x.h?'btn-main':'btn-ghost'}" target="_blank" rel="noopener" href="https://wa.me/524777982059?text=${encodeURIComponent('Hola RESILA, me interesa el paquete '+x.n)}">Quiero este paquete</a></div>`).join('');
+document.getElementById('pk').innerHTML=pk.map(x=>`<div class="card cut reveal ${x.h?'hot':''}">${x.h?'<span class="badge">El más pedido</span>':''}<h3>${x.n}</h3><div class="big grad">${x.p}</div><div class="note" style="margin:0 0 16px">${x.u}</div><ul>${x.l.map(l=>`<li>${l}</li>`).join('')}</ul><a class="btn ${x.h?'btn-main':'btn-ghost'}" target="_blank" rel="noopener" title="Se abre en otra pestaña" href="https://wa.me/524777982059?text=${encodeURIComponent('Hola RESILA, me interesa el paquete '+x.n)}">Quiero este paquete</a></div>`).join('');
 const ex=[['Logotipo e identidad de marca','desde $2,500'],['Fotografía de producto (20 fotos)','desde $1,800'],['Campañas de anuncios Meta o Google','desde $2,500/mes'],['Catálogo y respuestas automáticas en WhatsApp Business','desde $1,500'],['Textos y guiones para ventas','desde $900'],['Correo empresarial y dominio','desde $1,200/año']];
 document.getElementById('ex').innerHTML=ex.map(([a,b])=>`<div><b>${a}</b><span class="price">${b}</span></div>`).join('');
 const prev={
@@ -242,7 +255,7 @@ const pf=[
 {k:'flask',f:'flask.png',t:'Calculadoras en Flask',d:'Aplicación web con operaciones básicas y cálculo de distancia, con plantillas y blueprints.',g:['Python','Flask','Docker'],r:'IntroFlask'},
 {k:'angular',f:'angular.png',t:'Introducción a Angular',d:'Componentes, pipes y listas de datos: la base para construir sitios rápidos y ordenados.',g:['Angular'],r:'IntroAngular'},
 {k:'ts',f:'typescript.png',t:'Fundamentos de TypeScript',d:'Tipos, interfaces y funciones para escribir código web más seguro y fácil de mantener.',g:['TypeScript'],r:'IntroTypeScript'}];
-document.getElementById('pf').innerHTML=pf.map(x=>`<div class="card reveal"><div class="shot">${prev[x.k]}<img src="img/portafolio/${x.f}" alt="Captura de ${x.t}" onerror="this.remove()"></div><h3>${x.t}</h3><div class="tags">${x.g.map(t=>`<span>${t}</span>`).join('')}</div><p class="role">${x.d}</p><a href="https://github.com/IEVN1001-23002685/${x.r}" target="_blank" rel="noopener">Ver código en GitHub</a></div>`).join('');
+document.getElementById('pf').innerHTML=pf.map(x=>`<div class="card reveal"><div class="shot">${prev[x.k]}<img src="img/portafolio/${x.f}" alt="Captura de ${x.t}" onerror="this.remove()"></div><h3>${x.t}</h3><div class="tags">${x.g.map(t=>`<span>${t}</span>`).join('')}</div><p class="role">${x.d}</p><a href="https://github.com/IEVN1001-23002685/${x.r}" target="_blank" rel="noopener" title="Se abre en otra pestaña">Ver código en GitHub</a></div>`).join('');
 const st=[['Diagnóstico gratis','Revisamos tus redes, tu página y tu ficha de Maps, y te decimos qué está frenando tus ventas.'],['Propuesta clara','Te mandamos un plan con precio fijo y lo que vas a recibir cada mes.'],['Creamos y publicamos','Grabamos, editamos, diseñamos y programamos; tú apruebas antes de publicar.'],['Medimos y mejoramos','Cada mes te enseñamos los números y ajustamos lo que no funciona.']];
 document.getElementById('st').innerHTML=st.map(([a,b])=>`<div class="card cut reveal"><h3>${a}</h3><p class="role">${b}</p></div>`).join('');
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
