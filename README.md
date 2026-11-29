@@ -21,9 +21,6 @@ Las tarjetas del portafolio muestran una vista ilustrada. Si subes una captura c
 | Sistema de pizzería | `pizzeria.png` |
 | Lista de alumnos | `alumnos.png` |
 | Formularios y zodiaco | `zodiaco.png` |
-| Calculadoras en Flask | `flask.png` |
-| Introducción a Angular | `angular.png` |
-| Fundamentos de TypeScript | `typescript.png` |
 
 Tamaño recomendado: 1280 × 800 px.
 

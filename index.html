@@ -196,7 +196,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="band mv" id="portafolio"><div class="wrap">
   <span class="eyebrow">Portafolio</span>
   <h2>Proyectos de desarrollo web</h2>
-  <p class="lead">Proyectos y prácticas de desarrollo web de Ángel Saúl Reyna, nuestro desarrollador, con Angular, TypeScript y Flask. Puedes ver el código de cada uno en GitHub.</p>
+  <p class="lead">Sistemas web que hemos desarrollado con Angular y Flask. Puedes ver el código de cada uno en GitHub.</p>
   <div class="grid pf" id="pf"></div>
 </div></section>
 
@@ -263,10 +263,7 @@ ts:'<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#ffffff"/><r
 const pf=[
 {k:'pizza',f:'pizzeria.png',t:'Sistema de pizzería',d:'Pedidos, detalle de pedido y ventas con frontend en Angular, API en Flask y base de datos SQL.',g:['Angular','Flask','SQL'],r:'Examen_Pizzeria'},
 {k:'alumnos',f:'alumnos.png',t:'Lista de alumnos',d:'Módulo escolar que muestra y filtra alumnos, hecho con componentes de Angular.',g:['Angular','TypeScript'],r:'segundoParcialAngular'},
-{k:'zodiaco',f:'zodiaco.png',t:'Formularios y zodiaco',d:'Formularios reactivos con validación, registro de usuarios y cálculo del signo zodiacal.',g:['Angular','Formularios'],r:'segundoParcialAngular'},
-{k:'flask',f:'flask.png',t:'Calculadoras en Flask',d:'Aplicación web con operaciones básicas y cálculo de distancia, con plantillas y blueprints.',g:['Python','Flask','Docker'],r:'IntroFlask'},
-{k:'angular',f:'angular.png',t:'Introducción a Angular',d:'Componentes, pipes y listas de datos: la base para construir sitios rápidos y ordenados.',g:['Angular'],r:'IntroAngular'},
-{k:'ts',f:'typescript.png',t:'Fundamentos de TypeScript',d:'Tipos, interfaces y funciones para escribir código web más seguro y fácil de mantener.',g:['TypeScript'],r:'IntroTypeScript'}];
+{k:'zodiaco',f:'zodiaco.png',t:'Formularios y zodiaco',d:'Formularios reactivos con validación, registro de usuarios y cálculo del signo zodiacal.',g:['Angular','Formularios'],r:'segundoParcialAngular'}];
 document.getElementById('pf').innerHTML=pf.map(x=>`<div class="card reveal"><div class="shot">${prev[x.k]}<img src="img/portafolio/${x.f}" alt="Captura de ${x.t}" onerror="this.remove()"></div><h3>${x.t}</h3><div class="tags">${x.g.map(t=>`<span>${t}</span>`).join('')}</div><p class="role">${x.d}</p><a href="https://github.com/IEVN1001-23002685/${x.r}" target="_blank" rel="noopener" title="Se abre en otra pestaña">Ver código en GitHub</a></div>`).join('');
 const st=[['Diagnóstico gratis','Revisamos tus redes, tu página y tu ficha de Maps, y te decimos qué está frenando tus ventas.'],['Propuesta clara','Te mandamos un plan con precio fijo y lo que vas a recibir cada mes.'],['Creamos y publicamos','Grabamos, editamos, diseñamos y programamos; tú apruebas antes de publicar.'],['Medimos y mejoramos','Cada mes te enseñamos los números y ajustamos lo que no funciona.']];
 document.getElementById('st').innerHTML=st.map(([a,b])=>`<div class="card reveal"><h3>${a}</h3><p class="role">${b}</p></div>`).join('');
