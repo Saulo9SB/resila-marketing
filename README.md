@@ -14,15 +14,14 @@ Servicios: edición de video, manejo de redes sociales, sitios web y landing pag
 
 ## Agregar capturas reales al portafolio
 
-Las tarjetas del portafolio muestran una vista ilustrada. Si subes una captura con estos nombres a `img/portafolio/`, la tarjeta la muestra en su lugar:
+Las tarjetas del portafolio esperan una captura real de cada sitio en `img/portafolio/`. Hasta que el archivo exista, la tarjeta muestra el estado «Captura pendiente».
 
 | Proyecto | Archivo |
 |---|---|
-| Sistema de pizzería | `pizzeria.png` |
-| Lista de alumnos | `alumnos.png` |
-| Formularios y zodiaco | `zodiaco.png` |
+| CargaTel | `cargatel.webp` |
+| Hospital HDR | `hospital-hdr.webp` |
 
-Tamaño recomendado: 1280 × 800 px.
+Tamaño recomendado: 1280 × 800 px (proporción 16:10).
 
 ## Editar precios y textos
 
