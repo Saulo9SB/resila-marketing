@@ -9,25 +9,33 @@ Página estática de una sola página para Resila Marketing.
 | Sección | Qué contiene |
 |---|---|
 | Inicio | Logo a todo lo ancho, titular basado en la visión ("Que te vean. Que te recuerden. Que crezcas.") y botones a precios y WhatsApp |
-| Servicios | Videos · Manejo de redes sociales · Página web estática · Sitio web |
-| Precios | Pestañas por servicio. Precio promedio en México tachado y precio Resila (20% menos) |
+| Servicios | Edición de video · Redes sociales · Páginas web · Google Maps |
+| Precios | Pestañas: paquetes combinados y servicios por separado, más servicios adicionales |
 | Portafolio | Capturas de cargatel.com.mx y hospitalhdr.com con enlace |
 | Cómo trabajamos | Diagnóstico → Estrategia → Producción → Medición |
 | Nosotros | Misión y visión |
 | Contacto | Datos de contacto y un formulario que arma el mensaje y lo envía por WhatsApp |
 
-## Precios (MXN + IVA)
+## Precios (MXN, sin IVA)
 
-| Servicio | Promedio México 2026 | Resila (-20%) |
+**Paquetes combinados**
+
+| Paquete | Precio | Incluye |
 |---|---|---|
-| Redes · Esencial (1 red, 12 posts) | $6,000/mes | $4,800/mes |
-| Redes · Crecimiento (2 redes, 16 posts + 2 reels) | $12,000/mes | $9,600/mes |
-| Redes · Integral (3 redes, 20 posts + 4 reels, anuncios) | $20,000/mes | $16,000/mes |
-| Video suelto | $2,500 | $2,000 |
-| Videos · Arranque (4 al mes) | $6,000/mes | $4,800/mes |
-| Videos · Constante (8 al mes) | $12,000/mes | $9,600/mes |
-| Página web estática | $8,000 | $6,400 |
-| Sitio web (5 a 8 páginas) | $20,000 | $16,000 |
+| Arranque | $7,900 pago único + $2,500/mes | Google Maps, landing page, 4 reels, 1 red el primer mes |
+| Impulso (el más pedido) | $6,900/mes | Instagram y Facebook, 16 publicaciones + 4 reels, Maps, anuncios Meta, reporte |
+| Resiliencia total | $11,900/mes | 3 redes, 20 publicaciones + 8 reels, sitio web, anuncios Meta y Google, sesión trimestral |
+
+**Servicios por separado**
+
+| Servicio | Precio |
+|---|---|
+| Reel editado / paquete de 8 reels | $350 / $2,800 |
+| Redes sociales (1 red, 12 publicaciones) | desde $3,500/mes |
+| Landing page / sitio completo / tienda en línea | $4,500 / $9,000 / $15,000 |
+| Google Maps: alta / mantenimiento | $1,500 / $800 al mes |
+
+**Adicionales:** logotipo desde $2,500 · fotos de producto desde $1,800 · campañas de anuncios desde $2,500/mes · WhatsApp Business desde $1,500 · textos y guiones desde $900 · correo y dominio desde $1,200/año.
 
 ## Tecnología
 
@@ -42,7 +50,7 @@ assets/img/       → logo y capturas del portafolio
 
 ## Antes de publicar
 
-1. **WhatsApp:** cambia `WHATSAPP` al inicio de `js/main.js` (formato `521` + 10 dígitos).
+1. **WhatsApp:** ya configurado (479 104 3726). Se cambia en `WHATSAPP` al inicio de `js/main.js`.
 2. **Contacto:** en `index.html`, sección `#contacto`, cambia el número visible, el correo y los enlaces de Instagram y Facebook.
 3. **Imágenes:** convierte los PNG del portafolio a WebP (por ejemplo en squoosh.app) para que carguen más rápido.
 
