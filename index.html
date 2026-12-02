@@ -1,275 +1,418 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-MX">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RESILA Marketing</title>
-<meta name="description" content="RESILA Marketing · Edición de video, redes sociales, sitios web y Google Maps para negocios en León, Guanajuato.">
-<meta property="og:title" content="RESILA Marketing · León, Gto.">
-<meta property="og:description" content="Videos, redes sociales, páginas web y Google Maps para que tu negocio se vea, se recuerde y siga creciendo.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#fafaf7">
-<link rel="icon" href="img/logo-r.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-/* VOICE: cercana, segura y clara; habla a dueños de negocio de León.
-   IDEA: la pantalla del celular de un cliente: su reel, su ficha en Maps y su página, todo en orden.
-   PICTURE: un teléfono con un reel y tarjetas de Maps y web alrededor, en tonos limpios.
-   COLOUR+TYPE: blanco cálido, tinta casi negra, coral de la flecha del logo como acento y violeta suave de apoyo; Plus Jakarta Sans.
-   LAYOUT: bandas amplias, tarjetas redondeadas con sombra suave, mucho aire. */
-:root{color-scheme:light;--bg:#fafaf7;--bg2:#f1efe9;--panel:#fff;--ink:#15161c;--mute:#5a5d6b;--line:#e4e1d8;
---acc:#c73a1c;--acc-ink:#fff;--acc-soft:#ffe8e1;--vio:#5b45e0;--vio-soft:#ece9ff;--shadow:0 1px 2px #15161c0d,0 12px 32px -12px #15161c26}
-:root[data-theme=dark]{color-scheme:dark;--bg:#121318;--bg2:#1a1b22;--panel:#1f2029;--ink:#f3f2ee;--mute:#a8aab6;--line:#2e303b;--acc:#ff6a4b;--acc-ink:#15161c;--acc-soft:#3a1f19;--vio:#a596ff;--vio-soft:#25213f;--shadow:0 12px 32px -12px #000c}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0 0 .5em}
-h1{font-size:clamp(34px,5vw,58px)}h2{font-size:clamp(27px,3.4vw,40px)}h3{font-size:18px;line-height:1.3;letter-spacing:-.01em}
-p{margin:0 0 1em;max-width:64ch}
-.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
-.wrap{max-width:1200px;margin:0 auto}
-.lead{color:var(--mute);font-size:18px}
-.hl{color:var(--acc)}
-.eyebrow{display:inline-block;color:var(--vio);background:var(--vio-soft);font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:16px}
-/* nav */
-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:.02em}
-.brand img{width:36px;height:36px;object-fit:cover;border-radius:10px}
-.links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap;font-size:15px;font-weight:500}
-.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font:700 15px 'Plus Jakarta Sans',system-ui,sans-serif;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-main{background:var(--acc);color:var(--acc-ink);box-shadow:0 10px 24px -10px var(--acc)}
-.btn-ghost{border:1.5px solid var(--line);color:var(--ink);background:var(--panel)}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--vio);outline-offset:3px}
-/* hero */
-.hero{background:radial-gradient(50% 60% at 90% 10%,var(--acc-soft) 0,transparent 70%),radial-gradient(40% 50% at 0 100%,var(--vio-soft) 0,transparent 70%),var(--bg)}
-.hero-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.stage{position:relative;min-height:470px}
-.phone{position:absolute;left:50%;top:0;transform:translateX(-50%);width:230px;height:460px;border-radius:38px;background:var(--ink);padding:10px;box-shadow:0 40px 80px -30px #15161c66}
-.screen{width:100%;height:100%;border-radius:30px;overflow:hidden;position:relative;background:linear-gradient(160deg,#ffb199,#e8492b 45%,#5b45e0)}
-.screen svg{position:absolute;inset:0;width:100%;height:100%}
-.float{position:absolute;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:var(--shadow);font-size:14px;animation:float 7s ease-in-out infinite}
-.float b{display:block;font-size:15px}.float span{color:var(--mute)}
-.f-map{left:0;top:56px;display:flex;gap:12px;align-items:center;animation-delay:-2s}
-.f-web{right:0;top:210px;width:210px;animation-delay:-4s}
-.f-grow{left:4%;bottom:18px;display:flex;gap:12px;align-items:center;animation-delay:-1s}
-.dot{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none}
-.dot svg{width:22px;height:22px}
-.bar{height:8px;border-radius:4px;background:var(--bg2);margin-top:8px}
-@keyframes float{50%{transform:translateY(-8px)}}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(36px,5vw,64px)}
-.facts div{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
-.facts b{display:block;font-size:22px;letter-spacing:-.02em}.facts span{color:var(--mute);font-size:14px}
-/* cards */
-.grid{display:grid;gap:20px}
-.svc{grid-template-columns:repeat(4,minmax(0,1fr))}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px 24px;position:relative;box-shadow:var(--shadow);transition:transform .25s}
-.card:hover{transform:translateY(-4px)}
-.ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--acc-soft);margin-bottom:18px}
-.svc .card:nth-child(even) .ico{background:var(--vio-soft)}
-.ico{color:var(--acc)}.svc .card:nth-child(even) .ico{color:var(--vio)}.ico svg{width:26px;height:26px}
-.card ul{padding-left:18px;margin:0 0 16px;color:var(--mute);font-size:15px}
-.price{font-weight:800;font-size:15px;white-space:nowrap}
-.price small{display:block;color:var(--mute);font-weight:500;font-size:13px;white-space:normal}
-.mv{background:var(--bg2)}
-.mvg{grid-template-columns:repeat(2,minmax(0,1fr))}
-.mvg .card p{font-size:20px;color:var(--ink);font-weight:500;line-height:1.5}
-.mvg .tag{color:var(--acc);font-size:14px;font-weight:800;margin-bottom:8px}
-.mvg .card:nth-child(2) .tag{color:var(--vio)}
-/* packages */
-.pk{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
-.pk .card{display:flex;flex-direction:column}
-.pk .big{font-size:clamp(30px,3.4vw,40px);font-weight:800;letter-spacing:-.03em;margin:6px 0 0;white-space:nowrap}
-.pk .card.hot{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.pk .card.hot ul,.pk .card.hot .note{color:color-mix(in srgb,var(--bg) 72%,transparent)}
-.badge{position:absolute;top:-13px;left:24px;background:var(--acc);color:var(--acc-ink);font-size:13px;font-weight:800;padding:4px 12px;border-radius:999px}
-.pk ul{flex:1}
-.pk .btn{align-self:flex-start}
-.pk .card.hot .btn-ghost{background:transparent;color:var(--bg);border-color:color-mix(in srgb,var(--bg) 40%,transparent)}
-.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
-.extras div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);font-size:15px}
-.extras span{color:var(--acc)}
-.note{color:var(--mute);font-size:14px;margin-top:16px}
-/* portfolio */
-.pf{grid-template-columns:repeat(3,minmax(0,1fr))}
-.shot{aspect-ratio:16/10;background:var(--bg2);border-radius:14px;margin:-12px -10px 20px;overflow:hidden;position:relative;border:1px solid var(--line)}
-.shot img,.shot svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
-.tags span{font-size:13px;padding:2px 10px;border-radius:999px;background:var(--bg2);color:var(--mute)}
-.card a:not(.btn){font-weight:700;color:var(--vio)}
-/* steps */
-.steps{grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:s}
-.steps .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--acc-soft);color:var(--acc);font-weight:800;font-size:20px;margin-bottom:14px}
-/* team */
-.team{grid-template-columns:repeat(3,minmax(0,1fr))}
-.av{width:60px;height:60px;border-radius:50%;background:var(--vio-soft);color:var(--vio);display:grid;place-items:center;font-weight:800;font-size:19px;margin-bottom:14px}
-.team .card:first-child .av{background:var(--acc-soft);color:var(--acc)}
-.role{color:var(--mute);font-size:15px}
-/* contact */
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;background:var(--ink);color:var(--bg);border-radius:32px;padding:clamp(28px,5vw,64px)}
-.contact .lead{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.cbox{background:var(--panel);color:var(--ink);border-radius:22px;padding:8px 24px}
-.cbox a.row{display:flex;align-items:center;gap:14px;padding:16px 0;text-decoration:none;border-bottom:1px solid var(--line)}
-.cbox a.row:last-child{border:0}
-.cbox svg{width:30px;height:30px;flex:none}
-.cbox small{display:block;color:var(--mute)}
-.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--panel);color:var(--ink);padding:10px 16px;border-radius:8px}.skip:focus{top:12px}
-.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#1f9d55;box-shadow:0 10px 30px -6px #15161c66}.fab svg{width:30px;height:30px}
-footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.js .reveal.in{opacity:1;transform:none}
-@media(max-width:1000px){.svc,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.pf,.pk,.team,.extras{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:760px){.hero-in,.contact .wrap,.mvg{grid-template-columns:minmax(0,1fr)}.links{order:3;width:100%;margin:0;flex-wrap:nowrap;overflow-x:auto;gap:4px;scrollbar-width:none}.links a{flex:none;padding:10px 12px;min-height:44px;display:flex;align-items:center}.brand{margin-right:auto}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.svc,.steps,.pf,.pk,.team,.extras{grid-template-columns:minmax(0,1fr)}.stage{min-height:440px}.phone{width:200px;height:400px}.f-web{width:180px;top:190px}.float{font-size:13px;padding:10px 12px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Resila Marketing</title>
+  <meta name="description" content="Resila Marketing: videos, manejo de redes sociales, páginas web estáticas y sitios web para negocios en México. Paquetes claros, precios accesibles.">
+  <meta property="og:title" content="Resila Marketing">
+  <meta property="og:description" content="Que tu negocio se vea, se recuerde y siga creciendo.">
+  <meta property="og:image" content="assets/img/logo-resila.jpg">
+  <link rel="icon" href="assets/img/logo-resila.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter+Tight:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-<script>document.documentElement.classList.add('js')</script>
-<a class="skip" href="#principal">Saltar al contenido</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e8492b"/><stop offset="1" stop-color="#5b45e0"/></linearGradient>
-</defs></svg>
 
-<nav aria-label="Principal"><div class="wrap">
-  <a class="brand" href="#inicio"><img src="img/logo-r.png" alt="">RESILA</a>
-  <div class="links"><a href="#servicios">Servicios</a><a href="#paquetes">Paquetes</a><a href="#portafolio">Portafolio</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a></div>
-  <a class="btn btn-main" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20informes%20de%20sus%20servicios" target="_blank" rel="noopener" title="Se abre en otra pestaña">Cotiza gratis</a>
-</div></nav>
-<main id="principal">
+  <!-- Barra superior estilo Nike -->
+  <div class="topbar">
+    <div class="wrap topbar__inner">
+      <span>Paquetes con 20% menos que el promedio en México</span>
+      <a href="#precios">Ver precios</a>
+    </div>
+  </div>
 
-<header class="hero band" id="inicio">
-  <div class="wrap hero-in">
-    <div class="reveal in">
-      <span class="eyebrow">Agencia de marketing en León, Gto.</span>
-      <h1>Tu negocio, visto, recordado y <span class="hl">creciendo</span></h1>
-      <p class="lead">Hacemos videos, manejamos tus redes, construimos tu página web y te ponemos en Google Maps para que más clientes te encuentren y te elijan.</p>
-      <div class="ctas">
-        <a class="btn btn-main" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20un%20diagn%C3%B3stico%20gratis%20de%20mi%20negocio" target="_blank" rel="noopener" title="Se abre en otra pestaña">Diagnóstico gratis por WhatsApp</a>
-        <a class="btn btn-ghost" href="#paquetes">Ver paquetes y precios</a>
+  <!-- Navegación -->
+  <header class="nav" id="inicio">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#inicio" aria-label="Resila Marketing, inicio">
+        <span class="brand__mark"><img src="assets/img/logo-resila.jpg" alt=""></span>
+        <span class="brand__name">Resila<small>Marketing</small></span>
+      </a>
+      <nav class="nav__links" id="menu" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#precios">Precios</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn--dark btn--sm nav__cta js-wa" href="#contacto" data-msg="Hola Resila, quiero información sobre sus servicios.">Cotizar</a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO: imagen a todo lo ancho + titular enorme debajo -->
+    <section class="hero">
+      <div class="hero__media">
+        <img src="assets/img/logo-resila.jpg" alt="Logotipo de Resila Marketing: una R con una flecha de crecimiento en degradado">
+        <span class="streak streak--a" aria-hidden="true"></span>
+        <span class="streak streak--b" aria-hidden="true"></span>
+      </div>
+      <div class="wrap hero__copy">
+        <p class="eyebrow">Agencia de marketing · México</p>
+        <h1 class="display hero__title">
+          <span class="line"><span>Que te vean.</span></span>
+          <span class="line"><span>Que te recuerden.</span></span>
+          <span class="line"><span class="grad">Que crezcas.</span></span>
+        </h1>
+        <p class="hero__lead">Creamos videos, contenido para redes y páginas web que conectan con las personas y se traducen en clientes reales.</p>
+        <div class="hero__actions">
+          <a class="btn btn--dark" href="#precios">Ver paquetes</a>
+          <a class="btn btn--ghost js-wa" href="#contacto" data-msg="Hola Resila, quiero cotizar un proyecto.">Cotizar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cinta de servicios -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Videos</span><i></i><span>Redes sociales</span><i></i><span>Página web estática</span><i></i><span>Sitio web</span><i></i>
+        <span>Videos</span><i></i><span>Redes sociales</span><i></i><span>Página web estática</span><i></i><span>Sitio web</span><i></i>
       </div>
     </div>
-    <div class="stage reveal in" aria-hidden="true">
-      <div class="phone"><div class="screen"><svg viewBox="0 0 210 440" preserveAspectRatio="xMidYMid slice"><circle cx="160" cy="120" r="70" fill="#fff" opacity=".18"/><circle cx="40" cy="300" r="90" fill="#fff" opacity=".12"/><circle cx="105" cy="200" r="30" fill="#fff" opacity=".95"/><path d="M97 186l22 14-22 14z" fill="#e8492b"/><rect x="18" y="352" width="120" height="10" rx="5" fill="#fff"/><rect x="18" y="372" width="84" height="8" rx="4" fill="#fff" opacity=".7"/><circle cx="182" cy="300" r="11" fill="#fff" opacity=".9"/><circle cx="182" cy="336" r="11" fill="#fff" opacity=".9"/><circle cx="182" cy="372" r="11" fill="#fff" opacity=".9"/><rect x="18" y="22" width="50" height="8" rx="4" fill="#fff" opacity=".8"/></svg></div></div>
-      <div class="float f-map"><div class="dot" style="background:var(--acc-soft)"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7z" fill="var(--acc)"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg></div><div><b>Tu negocio</b><span>Abierto ahora · Cómo llegar</span></div></div>
-      <div class="float f-web"><b>tunegocio.mx</b><span>Página web con WhatsApp</span><div class="bar" style="width:90%"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:40%;background:var(--vio)"></div></div>
-      <div class="float f-grow"><div class="dot" style="background:var(--vio-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="var(--vio)" stroke-width="2.4" stroke-linecap="round"><path d="M4 18l6-6 4 4 6-8"/><path d="M15 8h5v5"/></svg></div><div><b>Reel listo</b><span>Publicado en Instagram</span></div></div>
+
+    <!-- SERVICIOS -->
+    <section class="section" id="servicios">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="display h2">Lo que hacemos</h2>
+          <p class="section__sub">Cuatro servicios, un mismo objetivo: que tu negocio destaque en el celular de tus clientes.</p>
+        </div>
+
+        <div class="services">
+          <article class="svc">
+            <div class="svc__art svc__art--video" aria-hidden="true">
+              <div class="phone"><div class="phone__screen"><span class="play"></span><span class="bar"></span></div></div>
+            </div>
+            <div class="svc__body">
+              <h3>Videos</h3>
+              <p>Reels y TikToks verticales con guion, grabación y edición pensados para detener el scroll.</p>
+              <span class="svc__price">Desde <strong>$2,000</strong> por video</span>
+            </div>
+          </article>
+
+          <article class="svc">
+            <div class="svc__art svc__art--social" aria-hidden="true">
+              <div class="feed"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="svc__body">
+              <h3>Manejo de redes sociales</h3>
+              <p>Calendario, diseño, textos, publicación y respuesta a mensajes en Instagram, Facebook y TikTok.</p>
+              <span class="svc__price">Desde <strong>$4,800</strong> al mes</span>
+            </div>
+          </article>
+
+          <article class="svc">
+            <div class="svc__art svc__art--landing" aria-hidden="true">
+              <div class="browser"><div class="browser__bar"><i></i><i></i><i></i></div><div class="browser__page"><b></b><span></span><span></span><em></em></div></div>
+            </div>
+            <div class="svc__body">
+              <h3>Página web estática</h3>
+              <p>Una página rápida, de una sola sección larga, con WhatsApp y formulario. Ideal para empezar.</p>
+              <span class="svc__price">Desde <strong>$6,400</strong> pago único</span>
+            </div>
+          </article>
+
+          <article class="svc">
+            <div class="svc__art svc__art--site" aria-hidden="true">
+              <div class="browser browser--back"><div class="browser__bar"><i></i><i></i><i></i></div></div>
+              <div class="browser"><div class="browser__bar"><i></i><i></i><i></i></div><div class="browser__page browser__page--grid"><b></b><span></span><span></span><span></span></div></div>
+            </div>
+            <div class="svc__body">
+              <h3>Sitio web</h3>
+              <p>Sitio de varias páginas: servicios, galería, blog y contacto, medido con Google Analytics.</p>
+              <span class="svc__price">Desde <strong>$16,000</strong> pago único</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRECIOS -->
+    <section class="section section--mist" id="precios">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="display h2">Paquetes y precios</h2>
+          <p class="section__sub">Investigamos lo que cobran las agencias de nivel medio en México en 2026 y bajamos el precio un 20%. Mismo trabajo profesional, sin cobrar de más.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Tipo de servicio">
+          <button class="tab is-active" role="tab" id="tab-redes" aria-selected="true" aria-controls="panel-redes">Redes sociales</button>
+          <button class="tab" role="tab" id="tab-videos" aria-selected="false" aria-controls="panel-videos" tabindex="-1">Videos</button>
+          <button class="tab" role="tab" id="tab-web" aria-selected="false" aria-controls="panel-web" tabindex="-1">Páginas y sitios web</button>
+        </div>
+
+        <!-- Redes -->
+        <div class="plans" role="tabpanel" id="panel-redes" aria-labelledby="tab-redes">
+          <article class="plan">
+            <h3 class="plan__name">Esencial</h3>
+            <p class="plan__for">Para negocios que empiezan en redes.</p>
+            <p class="plan__market">Promedio en México <s>$6,000</s></p>
+            <p class="plan__price"><span>$4,800</span> MXN / mes</p>
+            <ul class="plan__list">
+              <li>1 red social</li>
+              <li>12 publicaciones al mes</li>
+              <li>Diseño y textos incluidos</li>
+              <li>Calendario mensual de contenido</li>
+              <li>Reporte de resultados mensual</li>
+            </ul>
+            <a class="btn btn--ghost btn--block js-wa" href="#contacto" data-msg="Hola Resila, me interesa el paquete Esencial de redes sociales ($4,800/mes).">Elegir Esencial</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__tag">El más elegido</span>
+            <h3 class="plan__name">Crecimiento</h3>
+            <p class="plan__for">Para ganar seguidores y mensajes cada semana.</p>
+            <p class="plan__market">Promedio en México <s>$12,000</s></p>
+            <p class="plan__price"><span>$9,600</span> MXN / mes</p>
+            <ul class="plan__list">
+              <li>2 redes sociales</li>
+              <li>16 publicaciones + 2 reels al mes</li>
+              <li>Respuesta a mensajes de lunes a viernes</li>
+              <li>Estrategia y calendario mensual</li>
+              <li>Reporte de resultados mensual</li>
+            </ul>
+            <a class="btn btn--light btn--block js-wa" href="#contacto" data-msg="Hola Resila, me interesa el paquete Crecimiento de redes sociales ($9,600/mes).">Elegir Crecimiento</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">Integral</h3>
+            <p class="plan__for">Para marcas que quieren vender con anuncios.</p>
+            <p class="plan__market">Promedio en México <s>$20,000</s></p>
+            <p class="plan__price"><span>$16,000</span> MXN / mes</p>
+            <ul class="plan__list">
+              <li>3 redes sociales</li>
+              <li>20 publicaciones + 4 reels al mes</li>
+              <li>Gestión de anuncios en Meta (Facebook e Instagram)</li>
+              <li>Respuesta a mensajes de lunes a sábado</li>
+              <li>Reporte de resultados cada 15 días</li>
+            </ul>
+            <a class="btn btn--ghost btn--block js-wa" href="#contacto" data-msg="Hola Resila, me interesa el paquete Integral de redes sociales ($16,000/mes).">Elegir Integral</a>
+          </article>
+        </div>
+
+        <!-- Videos -->
+        <div class="plans" role="tabpanel" id="panel-videos" aria-labelledby="tab-videos" hidden>
+          <article class="plan">
+            <h3 class="plan__name">Video suelto</h3>
+            <p class="plan__for">Para una promoción o lanzamiento puntual.</p>
+            <p class="plan__market">Promedio en México <s>$2,500</s></p>
+            <p class="plan__price"><span>$2,000</span> MXN / video</p>
+            <ul class="plan__list">
+              <li>Reel o TikTok de hasta 60 segundos</li>
+              <li>Guion breve y grabación</li>
+              <li>Edición vertical con subtítulos</li>
+              <li>Música libre de derechos</li>
+              <li>1 ronda de cambios</li>
+            </ul>
+            <a class="btn btn--ghost btn--block js-wa" href="#contacto" data-msg="Hola Resila, me interesa un video suelto ($2,000).">Pedir un video</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">Arranque</h3>
+            <p class="plan__for">Un video por semana para mantenerte activo.</p>
+            <p class="plan__market">Promedio en México <s>$6,000</s></p>
+            <p class="plan__price"><span>$4,800</span> MXN / mes</p>
+            <ul class="plan__list">
+              <li>4 videos al mes</li>
+              <li>1 sesión de grabación mensual</li>
+              <li>Guiones y edición incluidos</li>
+              <li>Subtítulos y portada para cada video</li>
+              <li>2 rondas de cambios por video</li>
+            </ul>
+            <a class="btn btn--ghost btn--block js-wa" href="#contacto" data-msg="Hola Resila, me interesa el paquete Arranque de videos ($4,800/mes).">Elegir Arranque</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__tag">Más alcance</span>
+            <h3 class="plan__name">Constante</h3>
+            <p class="plan__for">Dos videos por semana para crecer rápido.</p>
+            <p class="plan__market">Promedio en México <s>$12,000</s></p>
+            <p class="plan__price"><span>$9,600</span> MXN / mes</p>
+            <ul class="plan__list">
+              <li>8 videos al mes</li>
+              <li>2 sesiones de grabación mensuales</li>
+              <li>Ideas basadas en tendencias</li>
+              <li>Subtítulos y portada para cada video</li>
+              <li>Reporte de reproducciones mensual</li>
+            </ul>
+            <a class="btn btn--light btn--block js-wa" href="#contacto" data-msg="Hola Resila, me interesa el paquete Constante de videos ($9,600/mes).">Elegir Constante</a>
+          </article>
+        </div>
+
+        <!-- Web -->
+        <div class="plans plans--two" role="tabpanel" id="panel-web" aria-labelledby="tab-web" hidden>
+          <article class="plan plan--featured">
+            <span class="plan__tag">Ideal para empezar</span>
+            <h3 class="plan__name">Página web estática</h3>
+            <p class="plan__for">Una sola página larga con todo lo que tu cliente necesita saber.</p>
+            <p class="plan__market">Promedio en México <s>$8,000</s></p>
+            <p class="plan__price"><span>$6,400</span> MXN pago único</p>
+            <ul class="plan__list">
+              <li>Hasta 6 secciones con diseño a la medida</li>
+              <li>Se ve perfecta en celular</li>
+              <li>Botón de WhatsApp y formulario</li>
+              <li>SEO básico para aparecer en Google</li>
+              <li>Entrega en 2 semanas</li>
+            </ul>
+            <a class="btn btn--light btn--block js-wa" href="#contacto" data-msg="Hola Resila, me interesa una página web estática ($6,400).">Quiero mi página</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">Sitio web</h3>
+            <p class="plan__for">Varias páginas para negocios con más servicios que mostrar.</p>
+            <p class="plan__market">Promedio en México <s>$20,000</s></p>
+            <p class="plan__price"><span>$16,000</span> MXN pago único</p>
+            <ul class="plan__list">
+              <li>De 5 a 8 páginas</li>
+              <li>Galería, blog o catálogo</li>
+              <li>Google Analytics instalado</li>
+              <li>SEO en cada página</li>
+              <li>Capacitación para actualizarlo</li>
+            </ul>
+            <a class="btn btn--ghost btn--block js-wa" href="#contacto" data-msg="Hola Resila, me interesa un sitio web ($16,000).">Quiero mi sitio</a>
+          </article>
+        </div>
+
+        <p class="fineprint">Precios en pesos mexicanos más IVA. El presupuesto para anuncios pagados no está incluido. Dominio y hosting se cotizan aparte (desde $1,500 al año). "Promedio en México" es la referencia de agencias de nivel medio en 2026.</p>
+      </div>
+    </section>
+
+    <!-- PORTAFOLIO -->
+    <section class="section" id="portafolio">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="display h2">Proyectos publicados</h2>
+          <p class="section__sub">Páginas reales, en línea y trabajando para sus negocios.</p>
+        </div>
+
+        <div class="work">
+          <a class="shot" href="https://cargatel.com.mx/" target="_blank" rel="noopener">
+            <div class="shot__img"><img src="assets/img/portafolio-cargatel.png" alt="Página de inicio de Cargatel, empresa de fletes y mudanzas" loading="lazy"></div>
+            <div class="shot__meta">
+              <div>
+                <h3>Cargatel</h3>
+                <p>Fletes y mudanzas · Página web</p>
+              </div>
+              <span class="shot__link">cargatel.com.mx <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+
+          <a class="shot" href="https://hospitalhdr.com/" target="_blank" rel="noopener">
+            <div class="shot__img"><img src="assets/img/portafolio-hdr.png" alt="Página de inicio del Hospital Dr. Raúl Hernández" loading="lazy"></div>
+            <div class="shot__meta">
+              <div>
+                <h3>Hospital Dr. Raúl Hernández</h3>
+                <p>Salud · Sitio web</p>
+              </div>
+              <span class="shot__link">hospitalhdr.com <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO TRABAJAMOS -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="display h2">Cómo trabajamos</h2>
+        </div>
+        <ol class="steps">
+          <li><h3>Diagnóstico</h3><p>Conocemos tu negocio, a tus clientes y a tu competencia.</p></li>
+          <li><h3>Estrategia</h3><p>Definimos mensajes, formatos y un calendario claro.</p></li>
+          <li><h3>Producción</h3><p>Grabamos, diseñamos y publicamos con tu aprobación.</p></li>
+          <li><h3>Medición</h3><p>Te mostramos resultados y ajustamos lo que no funciona.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="about" id="nosotros">
+      <div class="wrap about__inner">
+        <div class="about__logo"><img src="assets/img/logo-resila.jpg" alt="Logotipo de Resila Marketing" loading="lazy"></div>
+        <div class="about__text">
+          <p class="eyebrow eyebrow--light">Nosotros</p>
+          <div class="about__block">
+            <h2 class="display h3">Misión</h2>
+            <p>Impulsar el crecimiento de los negocios creando estrategias de marketing que conecten con las personas, generen emociones y se traduzcan en resultados reales.</p>
+          </div>
+          <div class="about__block">
+            <h2 class="display h3">Visión</h2>
+            <p>Que cada negocio que trabaje con nosotros se vea, se recuerde y siga creciendo con el tiempo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto">
+      <div class="wrap contact">
+        <div class="contact__intro">
+          <h2 class="display h2">Hablemos de tu negocio</h2>
+          <p class="section__sub">Cuéntanos qué necesitas y te respondemos por WhatsApp con una propuesta.</p>
+          <ul class="contact__list">
+            <li><span>WhatsApp</span><a class="js-wa" href="#contacto" data-msg="Hola Resila, quiero información.">55 0000 0000</a></li>
+            <li><span>Correo</span><a href="mailto:hola@resila.mx">hola@resila.mx</a></li>
+            <li><span>Instagram</span><a href="https://instagram.com/" target="_blank" rel="noopener">@resilamarketing</a></li>
+            <li><span>Facebook</span><a href="https://facebook.com/" target="_blank" rel="noopener">Resila Marketing</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="f-nombre">Tu nombre</label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" placeholder="Ej. Ana López" required>
+          </div>
+          <div class="field">
+            <label for="f-negocio">Nombre de tu negocio</label>
+            <input id="f-negocio" name="negocio" type="text" autocomplete="organization" placeholder="Ej. Café La Esquina">
+          </div>
+          <div class="field">
+            <label for="f-servicio">Servicio que te interesa</label>
+            <select id="f-servicio" name="servicio">
+              <option>Manejo de redes sociales</option>
+              <option>Videos</option>
+              <option>Página web estática</option>
+              <option>Sitio web</option>
+              <option>Todavía no sé, quiero asesoría</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-mensaje">Cuéntanos un poco más</label>
+            <textarea id="f-mensaje" name="mensaje" rows="4" placeholder="¿Qué vendes y qué te gustaría lograr?"></textarea>
+          </div>
+          <p class="form__error" id="formError" hidden>Escribe tu nombre para poder enviarte la propuesta.</p>
+          <button class="btn btn--dark btn--block" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__brand display">Resila<span>Marketing</span></p>
+      <nav class="footer__links" aria-label="Pie de página">
+        <a href="#servicios">Servicios</a>
+        <a href="#precios">Precios</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <p class="footer__copy">© <span id="year">2026</span> Resila Marketing. Hecho en México.</p>
     </div>
-  </div>
-  <div class="wrap facts reveal">
-    <div><b>4</b><span>servicios clave en un solo equipo</span></div>
-    <div><b>1 a 3 sem.</b><span>tiempo estimado para tu landing page</span></div>
-    <div><b>Gratis</b><span>diagnóstico de tu negocio antes de contratar</span></div>
-    <div><b>León, Gto.</b><span>atención en persona y por WhatsApp</span></div>
-  </div>
-</header>
+  </footer>
 
-<section class="band" id="servicios"><div class="wrap">
-  <span class="eyebrow">Servicios</span>
-  <h2>Todo lo que tu negocio necesita para que lo encuentren</h2>
-  <p class="lead">Elige uno o combínalos. Todos los precios están en pesos mexicanos y son estimados; te damos el precio final después de un diagnóstico gratis.</p>
-  <div class="grid svc" id="svc"></div>
-</div></section>
+  <a class="wa-float js-wa" href="#contacto" data-msg="Hola Resila, quiero información." aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.86 9.86 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .4-.06.62.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.3Z"/></svg>
+  </a>
 
-<section class="band mv"><div class="wrap">
-  <div class="grid mvg">
-    <div class="card reveal"><div class="tag">Misión</div><p>Impulsar el crecimiento de los negocios creando estrategias de marketing que conecten con las personas, generen emociones y se traduzcan en resultados reales.</p></div>
-    <div class="card reveal"><div class="tag">Visión</div><p>Que cada negocio que trabaje con nosotros se vea, se recuerde y siga creciendo con el tiempo.</p></div>
-  </div>
-</div></section>
-
-<section class="band" id="paquetes"><div class="wrap">
-  <span class="eyebrow">Paquetes</span>
-  <h2>Combina servicios y paga menos</h2>
-  <p class="lead">Cuestan menos que contratar cada servicio por separado.</p>
-  <div class="grid pk" id="pk"></div>
-  <h3 style="margin-top:48px">Servicios adicionales</h3>
-  <div class="extras" id="ex"></div>
-  <p class="note">Precios estimados en MXN, sin IVA. El presupuesto para anuncios pagados (Meta Ads, Google Ads), el dominio y el hosting se pagan aparte, directo a cada plataforma.</p>
-</div></section>
-
-<section class="band mv" id="portafolio"><div class="wrap">
-  <span class="eyebrow">Portafolio</span>
-  <h2>Proyectos de desarrollo web</h2>
-  <p class="lead">Sistemas web que hemos desarrollado con Angular y Flask. Puedes ver el código de cada uno en GitHub.</p>
-  <div class="grid pf" id="pf"></div>
-</div></section>
-
-<section class="band"><div class="wrap">
-  <span class="eyebrow">Proceso</span>
-  <h2>Cómo trabajamos</h2>
-  <div class="grid steps" id="st"></div>
-</div></section>
-
-<section class="band mv" id="equipo"><div class="wrap">
-  <span class="eyebrow">Equipo</span>
-  <h2>Quiénes somos</h2>
-  <div class="grid team">
-    <div class="card reveal"><div class="av">MÁ</div><h3>Miguel Ángel Reyes Lazo</h3><p class="role">Atención a clientes y ventas. Él te contesta por WhatsApp.</p><a href="https://www.instagram.com/miguelreyeslazo" target="_blank" rel="noopener" title="Se abre en otra pestaña">@miguelreyeslazo</a></div>
-    <div class="card reveal"><div class="av">ÁS</div><h3>Ángel Saúl Reyna Guerra</h3><p class="role">Desarrollo web: landing pages, sitios y tiendas en línea.</p><a href="https://github.com/IEVN1001-23002685" target="_blank" rel="noopener" title="Se abre en otra pestaña">GitHub</a></div>
-    <div class="card reveal"><div class="av">R</div><h3>Equipo RESILA</h3><p class="role">Edición de video, contenido para redes y Google Maps.</p></div>
-  </div>
-</div></section>
-
-<section class="band contact" id="contacto"><div class="wrap">
-  <div>
-    <h2>¿Listo para que tu negocio se vea?</h2>
-    <p class="lead">Escríbenos y te hacemos un diagnóstico gratis de tus redes, tu página y tu ficha de Google Maps. Te decimos qué mejorar aunque no nos contrates.</p>
-    <a class="btn btn-main" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20un%20diagn%C3%B3stico%20gratis" target="_blank" rel="noopener" title="Se abre en otra pestaña">Escribir por WhatsApp</a>
-  </div>
-  <div class="cbox">
-    <a class="row" href="https://wa.me/524777982059" target="_blank" rel="noopener" title="Se abre en otra pestaña"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z" fill="#1f9d55"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.6 1.1 1.6 2 2.7 2.6.3.1.5.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.5 0 .6-.3 1.5-1.4 1.9-1 .4-2.6.2-4.6-1.2-1.7-1.2-2.9-3-3.2-4-.4-1.2 0-2.3.1-2.4z" fill="#fff"/></svg><span><b>+52 477 798 2059</b><small>WhatsApp · Miguel Ángel</small></span></a>
-    <a class="row" href="https://www.instagram.com/miguelreyeslazo" target="_blank" rel="noopener" title="Se abre en otra pestaña"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#g)"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="#fff"/></svg><span><b>@miguelreyeslazo</b><small>Instagram</small></span></a>
-    <a class="row" href="#inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7z" fill="var(--acc)"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg><span><b>León, Guanajuato</b><small>Atención en persona con cita</small></span></a>
-  </div>
-</div></section>
-
-<a class="fab" href="https://wa.me/524777982059?text=Hola%20RESILA%2C%20quiero%20informes" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a RESILA"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z" fill="#fff"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.6 1.1 1.6 2 2.7 2.6.3.1.5.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.5 0 .6-.3 1.5-1.4 1.9-1 .4-2.6.2-4.6-1.2-1.7-1.2-2.9-3-3.2-4-.4-1.2 0-2.3.1-2.4z" fill="#1f9d55"/></svg></a>
-</main>
-<footer><div class="wrap"><span>© 2026 RESILA Marketing · León, Gto.</span><span>Hecho por el equipo RESILA</span></div></footer>
-
-<script>
-{
-const ic={
-video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg>',
-social:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 11l7.6-4M8.2 13l7.6 4"/></svg>',
-web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M9 14l-2 2 2 2M15 14l2 2-2 2"/></svg>',
-maps:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-7.5 7-13A7 7 0 005 9c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg>'};
-const svc=[
-{i:'video',t:'Edición de video',d:['Reels y TikToks con subtítulos y música','Videos de producto y testimonios','Ganchos en los primeros 3 segundos'],p:'Desde $350 por reel',s:'Paquete de 8 reels: $2,800'},
-{i:'social',t:'Manejo de redes sociales',d:['Facebook, Instagram y TikTok','Calendario, diseño y publicación','Respuesta a mensajes y reporte mensual'],p:'Desde $3,500 al mes',s:'1 red social, 12 publicaciones'},
-{i:'web',t:'Sitios web y landing pages',d:['Landing page para vender un producto','Sitio de empresa con catálogo','Botón de WhatsApp y formulario'],p:'Desde $4,500',s:'Sitio completo desde $9,000; tienda en línea desde $15,000'},
-{i:'maps',t:'Google Maps',d:['Alta y verificación del negocio','Fotos, horarios, servicios y palabras clave','Estrategia para conseguir reseñas reales'],p:'Desde $1,500',s:'Mantenimiento mensual: $800'}];
-document.getElementById('svc').innerHTML=svc.map(x=>`<div class="card reveal"><div class="ico">${ic[x.i]}</div><h3>${x.t}</h3><ul>${x.d.map(l=>`<li>${l}</li>`).join('')}</ul><div class="price">${x.p}<small>${x.s}</small></div></div>`).join('');
-const pk=[
-{n:'Arranque',p:'$7,900',u:'pago único + $2,500 al mes',l:['Ficha de Google Maps optimizada','Landing page de una sección con WhatsApp','4 reels editados','Manejo de 1 red social el primer mes'],h:0},
-{n:'Impulso',p:'$6,900',u:'al mes',l:['Manejo de Instagram y Facebook','16 publicaciones y 4 reels al mes','Google Maps con mantenimiento','Gestión de anuncios en Meta','Reporte mensual de resultados'],h:1},
-{n:'Resiliencia total',p:'$11,900',u:'al mes',l:['3 redes: Instagram, Facebook y TikTok','20 publicaciones y 8 reels al mes','Sitio web incluido (pago diferido en 6 meses)','Anuncios en Meta y Google','Sesión de fotos y video cada trimestre'],h:0}];
-document.getElementById('pk').innerHTML=pk.map(x=>`<div class="card reveal ${x.h?'hot':''}">${x.h?'<span class="badge">El más pedido</span>':''}<h3>${x.n}</h3><div class="big">${x.p}</div><div class="note" style="margin:0 0 16px">${x.u}</div><ul>${x.l.map(l=>`<li>${l}</li>`).join('')}</ul><a class="btn ${x.h?'btn-main':'btn-ghost'}" target="_blank" rel="noopener" title="Se abre en otra pestaña" href="https://wa.me/524777982059?text=${encodeURIComponent('Hola RESILA, me interesa el paquete '+x.n)}">Quiero este paquete</a></div>`).join('');
-const ex=[['Logotipo e identidad de marca','desde $2,500'],['Fotografía de producto (20 fotos)','desde $1,800'],['Campañas de anuncios Meta o Google','desde $2,500/mes'],['Catálogo y respuestas automáticas en WhatsApp Business','desde $1,500'],['Textos y guiones para ventas','desde $900'],['Correo empresarial y dominio','desde $1,200/año']];
-document.getElementById('ex').innerHTML=ex.map(([a,b])=>`<div><b>${a}</b><span class="price">${b}</span></div>`).join('');
-const prev={
-pizza:'<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#f6f4ef"/><rect width="320" height="26" fill="#e8492b"/><text x="12" y="18" fill="#fff" font-size="12" font-family="sans-serif">Pizzería · Pedidos</text><circle cx="70" cy="108" r="48" fill="#ffd08a"/><circle cx="70" cy="108" r="40" fill="#f2a03d"/><g fill="#c0392b"><circle cx="55" cy="92" r="7"/><circle cx="85" cy="100" r="7"/><circle cx="64" cy="124" r="7"/><circle cx="90" cy="126" r="6"/></g><g fill="#3a3c48"><rect x="140" y="50" width="160" height="16" rx="4" opacity=".9"/><rect x="140" y="76" width="130" height="10" rx="3" opacity=".4"/><rect x="140" y="96" width="150" height="10" rx="3" opacity=".4"/><rect x="140" y="116" width="110" height="10" rx="3" opacity=".4"/></g><rect x="140" y="146" width="90" height="26" rx="13" fill="#5b45e0"/><text x="156" y="163" fill="#ffffff" font-size="11" font-family="sans-serif">Ordenar</text></svg>',
-alumnos:'<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#f6f4ef"/><rect width="320" height="26" fill="#5b45e0"/><text x="12" y="18" fill="#ffffff" font-size="12" font-family="sans-serif">Escuela · Alumnos</text><g font-family="sans-serif" font-size="10" fill="#3a3c48">'+[0,1,2,3,4].map(i=>`<rect x="16" y="${40+i*30}" width="288" height="24" rx="4" fill="${i?'#ffffff':'#e4e1d8'}"/><circle cx="32" cy="${52+i*30}" r="7" fill="url(#g)"/><rect x="48" y="${48+i*30}" width="${90+i*12}" height="8" rx="3" fill="#c9c6bc"/><rect x="230" y="${48+i*30}" width="56" height="8" rx="3" fill="#f2a03d" opacity=".8"/>`).join('')+'</g></svg>',
-zodiaco:'<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#f6f4ef"/><rect width="320" height="26" fill="#f2a03d"/><text x="12" y="18" fill="#fff" font-size="12" font-family="sans-serif">Formulario · Zodiaco chino</text><g fill="#e4e1d8"><rect x="16" y="42" width="160" height="20" rx="4"/><rect x="16" y="72" width="160" height="20" rx="4"/><rect x="16" y="102" width="160" height="20" rx="4"/></g><rect x="16" y="136" width="80" height="24" rx="12" fill="#e8492b"/><circle cx="246" cy="104" r="52" fill="none" stroke="url(#g)" stroke-width="4"/>'+[...Array(12)].map((_,i)=>{const a=i*Math.PI/6;return `<circle cx="${246+44*Math.cos(a)}" cy="${104+44*Math.sin(a)}" r="4" fill="#3a3c48"/>`}).join('')+'<circle cx="246" cy="104" r="18" fill="url(#g)"/></svg>',
-flask:'<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#f6f4ef"/><rect width="320" height="26" fill="#e4e1d8"/><text x="12" y="18" fill="#3a3c48" font-size="12" font-family="sans-serif">Flask · Operaciones y distancia</text><rect x="20" y="42" width="130" height="140" rx="10" fill="#ffffff"/><rect x="30" y="52" width="110" height="30" rx="5" fill="#ffffff"/><text x="128" y="73" fill="#5b45e0" font-size="16" text-anchor="end" font-family="monospace">42</text>'+[0,1,2,3].map(r=>[0,1,2].map(c=>`<rect x="${30+c*38}" y="${92+r*22}" width="32" height="17" rx="4" fill="${c==2?'#e8492b':'#e4e1d8'}"/>`).join('')).join('')+'<circle cx="200" cy="140" r="8" fill="#5b45e0"/><circle cx="290" cy="60" r="8" fill="#f2a03d"/><path d="M200 140 L290 60" stroke="#3a3c48" stroke-dasharray="5 5" stroke-width="2"/><text x="252" y="112" fill="#c9c6bc" font-size="11" font-family="sans-serif">d = 120</text></svg>',
-angular:'<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#f6f4ef"/><rect width="320" height="26" fill="#e8492b"/><text x="12" y="18" fill="#fff" font-size="12" font-family="sans-serif">Angular · Héroes</text>'+[0,1,2].map(i=>`<rect x="${16+i*100}" y="44" width="88" height="130" rx="8" fill="#ffffff"/><rect x="${16+i*100}" y="44" width="88" height="66" rx="8" fill="url(#g)" opacity="${.5+i*.2}"/><rect x="${26+i*100}" y="122" width="60" height="9" rx="3" fill="#3a3c48"/><rect x="${26+i*100}" y="140" width="44" height="7" rx="3" fill="#c9c6bc"/>`).join('')+'</svg>',
-ts:'<svg viewBox="0 0 320 200"><rect width="320" height="200" fill="#ffffff"/><rect width="320" height="26" fill="#5b45e0"/><text x="12" y="18" fill="#ffffff" font-size="12" font-family="sans-serif">TypeScript · Fundamentos</text><g font-family="monospace" font-size="12"><text x="18" y="56" fill="#e8492b">interface</text><text x="92" y="56" fill="#3a3c48">Cliente {</text><text x="34" y="78" fill="#5b45e0">nombre</text><text x="86" y="78" fill="#c9c6bc">: string;</text><text x="34" y="100" fill="#5b45e0">pedidos</text><text x="94" y="100" fill="#c9c6bc">: number;</text><text x="18" y="122" fill="#3a3c48">}</text><text x="18" y="152" fill="#f2a03d">const</text><text x="64" y="152" fill="#3a3c48">total = sumar(a, b);</text></g></svg>'};
-const pf=[
-{k:'pizza',f:'pizzeria.png',t:'Sistema de pizzería',d:'Pedidos, detalle de pedido y ventas con frontend en Angular, API en Flask y base de datos SQL.',g:['Angular','Flask','SQL'],r:'Examen_Pizzeria'},
-{k:'alumnos',f:'alumnos.png',t:'Lista de alumnos',d:'Módulo escolar que muestra y filtra alumnos, hecho con componentes de Angular.',g:['Angular','TypeScript'],r:'segundoParcialAngular'},
-{k:'zodiaco',f:'zodiaco.png',t:'Formularios y zodiaco',d:'Formularios reactivos con validación, registro de usuarios y cálculo del signo zodiacal.',g:['Angular','Formularios'],r:'segundoParcialAngular'}];
-document.getElementById('pf').innerHTML=pf.map(x=>`<div class="card reveal"><div class="shot">${prev[x.k]}<img src="img/portafolio/${x.f}" alt="Captura de ${x.t}" onerror="this.remove()"></div><h3>${x.t}</h3><div class="tags">${x.g.map(t=>`<span>${t}</span>`).join('')}</div><p class="role">${x.d}</p><a href="https://github.com/IEVN1001-23002685/${x.r}" target="_blank" rel="noopener" title="Se abre en otra pestaña">Ver código en GitHub</a></div>`).join('');
-const st=[['Diagnóstico gratis','Revisamos tus redes, tu página y tu ficha de Maps, y te decimos qué está frenando tus ventas.'],['Propuesta clara','Te mandamos un plan con precio fijo y lo que vas a recibir cada mes.'],['Creamos y publicamos','Grabamos, editamos, diseñamos y programamos; tú apruebas antes de publicar.'],['Medimos y mejoramos','Cada mes te enseñamos los números y ajustamos lo que no funciona.']];
-document.getElementById('st').innerHTML=st.map(([a,b])=>`<div class="card reveal"><h3>${a}</h3><p class="role">${b}</p></div>`).join('');
-const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
-document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
-}
-</script>
+  <script src="js/main.js"></script>
 </body>
 </html>
