@@ -4,7 +4,7 @@
 
 /* ⚠️ CAMBIA AQUÍ TU NÚMERO DE WHATSAPP
    Formato: 52 + 10 dígitos, sin espacios ni signos. Ej: 5215512345678 */
-const WHATSAPP = "520000000000";
+const WHATSAPP = "5214791043726";
 
 const waLink = (msg) =>
   `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
